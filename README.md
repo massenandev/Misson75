@@ -1,5 +1,7 @@
 # Mission75
 
+![Mission75 logo](assets/mission75-logo.png)
+
 Mission75 is an iOS-first Expo/React Native tracker for completing the 75 Hard
 challenge. It works fully offline: one active challenge, one daily checklist,
 device-local storage, and a final-hour reminder.
