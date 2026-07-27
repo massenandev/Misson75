@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+.env
+.DS_Store
+supabase/.DS_Store
+dist/
+coverage/
+npm-debug.log*

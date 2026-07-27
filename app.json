@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Mission75",
+    "slug": "mission75",
+    "version": "1.0.0",
+    "scheme": "mission75",
+    "icon": "./assets/mission75-logo.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": { "bundleIdentifier": "com.example.mission75" },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/mission75-logo.png",
+        "backgroundColor": "#090909"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Mission75 to access your photos for your private daily progress photo.",
+          "cameraPermission": "Allow Mission75 to use your camera for your private daily progress photo."
+        }
+      ],
+      ["expo-notifications", { "color": "#D71920" }]
+    ]
+  }
+}
