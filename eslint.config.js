@@ -4,6 +4,6 @@ const { defineConfig } = require('eslint/config');
 module.exports = defineConfig([
   expoConfig,
   {
-    ignores: ['node_modules/', '.expo/', 'dist/', 'coverage/', 'supabase/functions/**'],
+    ignores: ['node_modules/', '.expo/', 'dist/', 'coverage/'],
   },
 ]);

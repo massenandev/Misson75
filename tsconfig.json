@@ -9,6 +9,5 @@
     "types": ["node"]
   },
   "include": ["App.tsx", "src/**/*.ts", "src/**/*.tsx"],
-  "exclude": ["supabase/functions"],
   "extends": "expo/tsconfig.base"
 }
